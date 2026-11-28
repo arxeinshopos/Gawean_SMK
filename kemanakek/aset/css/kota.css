@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 92px; /* jarak buat navigasi yang nempel di atas */
+}
+
+.bungkus {
+    width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.merah {
+    color: #e8112d;
+}
+
+/* navigasi */
+.nav-atas {
+    padding-top: 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 999;
+}
+
+.nav-dalam {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 46px;
+    width: 46px;
+    margin-right: 12px;
+    border-radius: 50%;
+}
+
+.logo span {
+    color: #e8112d;
+}
+
+.menu a {
+    margin-left: 35px;
+    font-size: 15px;
+    padding: 8px 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #e8112d;
+}
+
+/* halaman yang lagi dibuka dikasih pil merah */
+.menu a.aktif {
+    background-color: #e8112d;
+    border-radius: 50px;
+}
+
+.menu a.aktif:hover {
+    color: black;
+}
+
+/* garis hiasan */
+.garis {
+    height: 2px;
+    background-color: white;
+    margin-top: 20px;
+    position: relative;
+}
+
+.garis-merah {
+    position: absolute;
+    left: 30%;
+    top: 0;
+    width: 25%;
+    height: 2px;
+    background-color: #e8112d;
+}
+
+/* teks berjalan */
+.jalur-jalan {
+    background-color: #e8112d;
+    margin-top: 35px;
+    overflow: hidden;
+    padding: 12px 0;
+    white-space: nowrap;
+}
+
+.isi-jalan {
+    display: inline-block;
+    font-family: 'Anton', sans-serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    animation: jalan 18s linear infinite;
+}
+
+/* teks geser ke kiri, diulang terus */
+@keyframes jalan {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* judul halaman */
+.kepala-halaman {
+    padding: 70px 0 30px 0;
+    text-align: center;
+}
+
+.label-halaman {
+    color: #e8112d;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.judul-halaman {
+    font-family: 'Anton', sans-serif;
+    font-size: 78px;
+    line-height: 1;
+}
+
+.keterangan-halaman {
+    width: 620px;
+    margin: 22px auto 0 auto;
+    color: #d6d6d6;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* daftar kota */
+.daftar-kota {
+    margin-top: 30px;
+}
+
+.card-kota {
+    display: flex;
+    background-color: #141414;
+    margin-bottom: 30px;
+    border: 2px solid #242424;
+    transition: 0.3s;
+}
+
+.card-kota:hover {
+    border-color: #e8112d;
+}
+
+.foto-kota {
+    width: 460px;
+    overflow: hidden;
+}
+
+.foto-kota img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+/* efek saat disentuh */
+.card-kota:hover .foto-kota img {
+    transform: scale(1.08);
+}
+
+.isi-kota {
+    padding: 32px 40px;
+    width: 740px;
+}
+
+/* label kecil di atas nama kota */
+.tag-kota {
+    display: inline-block;
+    background-color: #e8112d;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 16px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+}
+
+.isi-kota h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 40px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.isi-kota p {
+    color: #d6d6d6;
+    font-size: 14px;
+    line-height: 1.8;
+    width: 600px;
+    margin-bottom: 16px;
+}
+
+.fakta {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.fakta li {
+    background-color: #0b0b0b;
+    border: 1px solid #333333;
+    font-size: 13px;
+    padding: 8px 16px;
+    margin-right: 10px;
+    margin-bottom: 8px;
+}
+
+.fakta li:hover {
+    border-color: #e8112d;
+    color: #e8112d;
+}
+
+/* kutipan */
+.kutipan {
+    background-color: #141414;
+    border-top: 3px solid #e8112d;
+    border-bottom: 3px solid #e8112d;
+    padding: 55px 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.kutipan p {
+    font-family: 'Anton', sans-serif;
+    font-size: 34px;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+/* footer */
+.footer {
+    background-color: #050505;
+    padding: 30px 0;
+    margin-top: 0;
+}
+
+.footer-dalam {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #9a9a9a;
+}

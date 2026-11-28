@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 92px; /* jarak buat navigasi yang nempel di atas */
+}
+
+.bungkus {
+    width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.merah {
+    color: #e8112d;
+}
+
+/* navigasi */
+.nav-atas {
+    padding-top: 25px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 999;
+}
+
+.nav-dalam {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 46px;
+    width: 46px;
+    margin-right: 12px;
+    border-radius: 50%;
+}
+
+.logo span {
+    color: #e8112d;
+}
+
+.menu a {
+    margin-left: 35px;
+    font-size: 15px;
+    padding: 8px 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #e8112d;
+}
+
+/* halaman yang lagi dibuka dikasih pil merah */
+.menu a.aktif {
+    background-color: #e8112d;
+    border-radius: 50px;
+}
+
+.menu a.aktif:hover {
+    color: black;
+}
+
+/* garis hiasan */
+.garis {
+    height: 2px;
+    background-color: white;
+    margin-top: 20px;
+    position: relative;
+}
+
+.garis-merah {
+    position: absolute;
+    left: 30%;
+    top: 0;
+    width: 25%;
+    height: 2px;
+    background-color: #e8112d;
+}
+
+/* judul halaman */
+.kepala-halaman {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 70px 0 40px 0;
+}
+
+.label-halaman {
+    color: #e8112d;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.judul-halaman {
+    font-family: 'Anton', sans-serif;
+    font-size: 72px;
+    line-height: 1;
+}
+
+.keterangan-halaman {
+    width: 520px;
+    margin-top: 18px;
+    color: #d6d6d6;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* catatan harga di kanan */
+.catatan-harga {
+    border: 2px solid #e8112d;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* kartu hotel */
+.deret-hotel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.kartu-hotel {
+    width: 585px;
+    background-color: #141414;
+    border: 2px solid #242424;
+    margin-bottom: 35px;
+    transition: 0.3s;
+}
+
+.kartu-hotel:hover {
+    border-color: #e8112d;
+}
+
+.foto-hotel {
+    position: relative;
+    overflow: hidden;
+}
+
+.foto-hotel img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+/* efek saat disentuh */
+.kartu-hotel:hover .foto-hotel img {
+    transform: scale(1.07);
+}
+
+/* bintang di pojok foto */
+.bintang {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    background-color: rgba(0,0,0,0.75);
+    padding: 7px 14px;
+    border-radius: 50px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #e8112d;
+}
+
+.isi-hotel {
+    padding: 26px 30px 30px 30px;
+}
+
+.isi-hotel h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.lokasi {
+    color: #e8112d;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.deskripsi {
+    color: #d6d6d6;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.fasilitas {
+    font-size: 13px;
+    color: #e6e6e6;
+    margin-bottom: 20px;
+}
+
+/* rincian harga */
+.daftar-harga {
+    border-top: 2px solid #2a2a2a;
+    padding-top: 14px;
+}
+
+.baris-harga {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-bottom: 1px dashed #3a3a3a;
+    font-size: 14px;
+    color: #d6d6d6;
+}
+
+.baris-harga .harga {
+    color: #e8112d;
+    font-weight: 600;
+}
+
+.catatan {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #8f8f8f;
+}
+
+/* tips hemat */
+.tips {
+    background-color: #141414;
+    border-left: 6px solid #e8112d;
+    padding: 24px 30px;
+    margin-bottom: 60px;
+}
+
+.tips p {
+    font-size: 14px;
+    color: #d6d6d6;
+    line-height: 1.7;
+}
+
+.tips strong {
+    color: white;
+}
+
+/* footer */
+.footer {
+    background-color: #050505;
+    padding: 30px 0;
+    margin-top: 0;
+}
+
+.footer-dalam {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #9a9a9a;
+}
